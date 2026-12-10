@@ -14,17 +14,17 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node": "4.2.0",
     "@mdx-js/mdx": "^3.1.1",
-    "effect": "4.1.4",
+    "effect": "4.2.0",
     "esbuild": "^0.28.2",
-    "mermaid": "13.0.0-alpha.2",
+    "mermaid": "13.0.0-alpha.4",
     "parse5": "^8.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1",
     "remark-parse": "^11.0.0",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "shiki": "^4.6.0",
     "unified": "^11.0.5",
     "yaml": "^2.9.1"
@@ -32,7 +32,7 @@
   "devDependencies": {
     "@roadmark/test-fixtures": "workspace:*",
     "@types/mdast": "^4.0.4",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0"
   }
 }
